@@ -1,4 +1,4 @@
-//This is the first program i have done. So i did this program with the limited knowledge i have.So, to get the output correctly, you should enter your data without leaving any space
+//To get the output correctly, you should enter your data without leaving any space
 
 #include <stdio.h>
 
